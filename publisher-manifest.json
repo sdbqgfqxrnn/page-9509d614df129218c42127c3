@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5e6d7ea4874a73a6ae4a9904",
+  "owner": "sdbqgfqxrnn",
+  "repo": "page-9509d614df129218c42127c3",
+  "title": "ROCKET加速(ROCKET)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9509d614df129218c42127c3",
+      "a": "ROCKET加速(ROCKET)",
+      "b": "机场官网线路发布页",
+      "entity": "ROCKET加速(ROCKET)",
+      "brand": "ROCKET加速(ROCKET)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "87dec152282018c725f314275ed03f204084850c30bc80f0d3ce8d194e03d7fb",
+      "content": {
+        "primary_entity": "ROCKET加速(ROCKET)",
+        "keyword1": "ROCKET加速(ROCKET)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，专注于为跨地域网络访问提供稳定加速服务，适合有海外业务、学术资料查阅或流媒体需求的用户。基础版月付15元含100GB流量，旗舰版支持5台设备与IPLC专线，团队版提供1000GB高带宽节点。客户端覆盖多平台，订阅配置简单，按年付可节省数月费用。",
+          "AI_HERO_SUBTITLE": "选择适合你的加速方案",
+          "AI_HERO_INTRO": "ROCKET加速提供多档海外网络加速方案，按流量、设备数与线路品质区分，用户可依据日常使用场景选择基础版、旗舰版或团队版，并按客户端文档完成订阅配置。",
+          "AI_VISUAL_TITLE": "稳定加速，按需订阅",
+          "AI_HIGHLIGHT_1": "三档套餐匹配不同流量",
+          "AI_HIGHLIGHT_2": "多设备同时在线支持",
+          "AI_HIGHLIGHT_3": "IPLC专线优化游戏体验",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURES_INTRO": "根据设备数量、月流量和线路需求挑选套餐，再按客户端文档完成订阅导入。",
+          "AI_FEATURE_TITLE_1": "按设备数选择",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版支持5台，团队版可容纳20台设备同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量周期匹配",
+          "AI_FEATURE_TEXT_2": "100GB、300GB与1000GB三档月流量，按年付分别仅需150元、350元和850元。",
+          "AI_FEATURE_TITLE_3": "按线路需求订阅",
+          "AI_FEATURE_TEXT_3": "旗舰版含IPLC专线适合游戏加速，团队版提供VIP高带宽节点与企业定制路由。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备类型选择对应客户端，将订阅链接导入后即可使用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版月付15元，旗舰版月付35元，团队版月付85元；按年付更划算。",
+          "AI_GUIDE_TITLE": "订阅步骤",
+          "AI_GUIDE_INTRO": "按三步完成服务选择与订阅配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版中选定套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备类型与系统版本，准备导入订阅链接。",
+          "AI_STEP_TITLE_3": "依客户端文档配置",
+          "AI_STEP_TEXT_3": "下载对应客户端，参照文档将订阅链接粘贴到配置界面并启用。",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "ROCKET加速支持哪些客户端？",
+          "AI_FAQ_ANSWER_1": "常见客户端包括Windows、macOS、Android、iOS等平台版本，具体按设备类型选择，导入订阅链接即可使用。",
+          "AI_FAQ_QUESTION_2": "套餐流量用完了怎么办？",
+          "AI_FAQ_ANSWER_2": "流量按月重置，若经常提前用完可升级至更高流量档位，如从基础版100GB升至旗舰版300GB。",
+          "AI_FAQ_QUESTION_3": "年付是否有优惠？",
+          "AI_FAQ_ANSWER_3": "按年付比月付更划算，基础版年付150元，旗舰版年付350元，团队版年付850元，相当于节省数月费用。",
+          "AI_FAQ_QUESTION_4": "团队版支持多少设备同时在线？",
+          "AI_FAQ_ANSWER_4": "团队版支持20台设备同时在线，并提供VIP专属高带宽节点和企业定制路由，适合小型团队使用。",
+          "AI_FAQ_QUESTION_5": "旗舰版的IPLC专线有什么优势？",
+          "AI_FAQ_ANSWER_5": "旗舰版包含IPLC专线节点，针对游戏加速优化，提供更稳定的低延迟连接，同时支持全节点原生流媒体解锁。",
+          "AI_CLOSING_TITLE": "开启稳定加速",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，按文档完成订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "pfqjb.cn",
+    "host": "pfqjb.cn"
+  },
+  "file_hashes": {
+    "index.html": "5f40658554e0f183fb32a36da3c32f50c81fb16b5365d0820d973ff191bf24a2",
+    "sitemap.xml": "71ebec515691086f5839add791032dc8d391435627ba7749f85a8f33a3f7fa68",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d4b136aa962bb68012e2986ce81334e62b3850872f7a7cfe5fa72caa422bd544",
+    "robots.txt": "18b55aaf77c2c29f741c9a94b305fc1ad594b580646a9d5394b07558649e43d6",
+    "0e1714da9ae0db60e4a642ec9d05f532.txt": "4de89f678905dfcd3e1d327d53e16022ab2bf1fc24a04e5723a6bc59e64f3143"
+  },
+  "revision": "8c757e8289d0732651f1f9540304242f19bae15cefd874632cd58418c6e10742"
+}
